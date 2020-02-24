@@ -4,7 +4,4 @@
 
 Learning Python:
 * [Python Foundation's Recommended Resources](https://wiki.python.org/moin/BeginnersGuide/NonProgrammers)
-* [Prominent Python Blogger's Guide](https://docs.python-guide.org/intro/learning)
-
-Tools:
-* [Thonny](https://thonny.org/) - Beginner Python IDE
+* [The Hitchhiker's Guide to Python](https://docs.python-guide.org/intro/learning)
