@@ -1,3 +1,3 @@
-# The Rural Hack Club Wiki
+# The Rural Computing Club Wiki
 
-Welcome to the Rural Hack Club Wiki!
+Welcome to the Wiki!
